@@ -3,3 +3,4 @@ declare const _default: import("drizzle-kit").ConfigVariant<"postgresql", "defau
 export default _default;
 //# sourceMappingURL=drizzle.config.d.ts.map 
  
+ 
