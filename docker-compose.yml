@@ -9,6 +9,6 @@ services:
       POSTGRES_DB: chaicode
     volumes:
       - "postgres_data:/var/lib/postgresql/data"
- 
+  
 volumes:
   postgres_data:
